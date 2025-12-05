@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="TextView">Welcome To Android Studio</string>
+    <string name="welcome_to_android_studio">Welcome To Android Studio</string>
+    <string name="welcome_to_android_development">Welcome to Android Development!</string>
+    <string name="click_me">Click Me</string>
+</resources>
